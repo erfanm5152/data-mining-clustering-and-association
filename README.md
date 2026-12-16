@@ -12,6 +12,14 @@ Open the notebook in JupyterLab or Colab and run the sections in order. Install 
 | Small grocery exercise | `GroceryStoreDataSet.csv` | Association rules with support, confidence and lift |
 | Larger grocery exercise | `Grocery Products Purchase.csv` | Frequent itemsets across 9,835 transactions |
 
+## Dataset sources
+
+| Notebook input | Dataset and access |
+| --- | --- |
+| `Country-data.csv` | The HELP International country-indicator table used for clustering. The course version contains 167 countries with nine numeric indicators. [Country-data distribution](https://www.kaggle.com/datasets/rohan0301/unsupervised-learning-on-country-data) · [Dataset documentation](https://search.r-project.org/CRAN/refmans/FPDclustering/html/Country_data.html) |
+| `GroceryStoreDataSet.csv` | The 20-basket teaching example. The linked copy has one column per common item position and spells `SUGAR` differently from the course file. To use it with the notebook, discard empty fields and write each basket as one quoted, comma-separated field without a header. [Public reference copy in wide CSV format](https://raw.githubusercontent.com/Prof-Rodrigo-Silva/ScriptR/master/R%20-%20Avan%C3%A7ado%20-%20Data%20Mining/GroceryStoreDataSet.csv) |
+| `Grocery Products Purchase.csv` | The course CSV export of the Groceries dataset, with 9,835 transactions and 169 distinct product categories. The notebook reads one transaction per row, with products in separate columns. [Groceries source and citation in arules](https://michael.hahsler.net/arules/reference/Groceries.html) |
+
 ## Country clustering
 
 The notebook constructs distance and similarity representations, runs K-means, and repeats the analysis on two PCA components. It compares sorted similarity matrices to see how strongly items within each assignment group resemble one another. The DBSCAN section explores density-based clustering and inspects how the parameters affect the assignments.
